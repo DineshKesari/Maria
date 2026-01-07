@@ -16,10 +16,3 @@
 3. Start the project with `npm start`
 4. Open your browser and navigate to the provided URL
 
-## License 📝
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
-## Contact 📫
-
-For any questions or contributions, please contact [bharathajjarapu@duck.com](mailto:bharathajjarapu@duck.com).
